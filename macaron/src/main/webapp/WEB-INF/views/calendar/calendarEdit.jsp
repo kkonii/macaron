@@ -22,14 +22,20 @@
 		</div>
 		<div id = "cont-wrap">
 			<div>
-				<form:form action = "edit.do" method = "post" modelAttribute = "calendarVO" id = "calendar_register">
+				<form:form action = "edit.do" method = "post" modelAttribute = "calendar" id = "calendar_register">
 					<form:input type="hidden" path="cal_num" value="${calendar.cal_num}"/>
 					<ul id = "select-section">
 						<li class="hide">
-							<input type="checkbox" id="cal_category" name="cal_category" value="pink" onclick="checkOne(this)" checked /> 데이트
-							<input type="checkbox" id="cal_category" name="cal_category" value="chartreuse" onclick="checkOne(this)"/> 기념일
-							<input type="checkbox" id="cal_category" name="cal_category" value="gray" onclick="checkOne(this)"/> 기타
-						</li>	
+							<label>
+								<input type="checkbox" id="cal_category_pink" name="cal_category" value="pink" onclick="checkOne(this)" checked /> 데이트
+							</label>
+							<label>
+								<input type="checkbox" id="cal_category_chartreuse" name="cal_category" value="chartreuse" onclick="checkOne(this)"/> 기념일
+							</label>
+							<label>
+								<input type="checkbox" id="cal_category_gray" name="cal_category" value="gray" onclick="checkOne(this)"/> 기타
+							</label>
+						</li>
 						<li>
 							<img class = "option-icon" src = "../image_bundle/notebook.png">
 							<span class = "option-title">일정</span>
